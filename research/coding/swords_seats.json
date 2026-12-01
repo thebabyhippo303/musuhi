@@ -1,0 +1,87 @@
+{
+ "final_room": {
+  "from": "22:18:20",
+  "to": "23:41:40",
+  "minutes": 83.3,
+  "seats": {
+   "Chroma": {
+    "steps": 454,
+    "think_mean_s": 9.5,
+    "moved": 128,
+    "moved_with_look_and_radio": 0,
+    "moved_with_look": 21,
+    "picture_open_steps": 137
+   },
+   "Vellum": {
+    "steps": 288,
+    "think_mean_s": 11.1,
+    "moved": 171,
+    "moved_with_look_and_radio": 171,
+    "moved_with_look": 171,
+    "picture_open_steps": 0
+   },
+   "Sable": {
+    "steps": 360,
+    "think_mean_s": 7.6,
+    "moved": 180,
+    "moved_with_look_and_radio": 179,
+    "moved_with_look": 179,
+    "picture_open_steps": 0
+   },
+   "Lark": {
+    "steps": 306,
+    "think_mean_s": 10.7,
+    "moved": 167,
+    "moved_with_look_and_radio": 167,
+    "moved_with_look": 167,
+    "picture_open_steps": 0
+   }
+  }
+ },
+ "first_entry_until_handoff": {
+  "from": "13:57:42",
+  "to": "15:29:00",
+  "minutes": 91.3,
+  "seats": {
+   "Chroma": {
+    "steps": 181,
+    "think_mean_s": 8.2,
+    "moved": 51,
+    "moved_with_look_and_radio": 0,
+    "moved_with_look": 0,
+    "picture_open_steps": 34
+   },
+   "Vellum": {
+    "steps": 196,
+    "think_mean_s": 9.4,
+    "moved": 98,
+    "moved_with_look_and_radio": 8,
+    "moved_with_look": 96,
+    "picture_open_steps": 0
+   },
+   "Kestrel": {
+    "steps": 280,
+    "think_mean_s": 7.5,
+    "moved": 73,
+    "moved_with_look_and_radio": 0,
+    "moved_with_look": 3,
+    "picture_open_steps": 0
+   }
+  }
+ },
+ "sable_handoff": {
+  "from": "15:30:32",
+  "to": "15:33:50",
+  "minutes": 3.3,
+  "seats": {
+   "Sable": {
+    "steps": 28,
+    "think_mean_s": 6.4,
+    "moved": 20,
+    "moved_with_look_and_radio": 0,
+    "moved_with_look": 0,
+    "picture_open_steps": 0
+   }
+  }
+ }
+}

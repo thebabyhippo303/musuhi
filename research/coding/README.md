@@ -46,3 +46,15 @@ Data and code behind Figure 5 and §6.2 of the paper.
 - `key_return.json`: maps each `Q` excerpt to its seat and model. `results_return.json` holds the mean.
 - `extract_return.py`: builds the sheet and key from the raw run folder (not published), with the masking of `extract_radio.py`, which also masks the traveler name Sol as a model name.
 - `analyze_return.py`: combines the two coders' scores. Run it from the repository root: `python3 research/coding/analyze_return.py`.
+
+## Four Swords (§2.2, Figure 8)
+
+Not reflections: the radio messages of a day of play, marked for what each message does.
+
+- `sheet_swords.txt`, `CODEBOOK_swords.md`: the 734 messages (IDs `X`) the six players sent while a room or a diagnosis was running, shuffled, with the signatures removed, and the guide with its seven marks. The sheet is published with the lab's blacklines (room codes, the relay city, local paths and file names, internal tool names); the coders worked from the same sheet without them.
+- `coder_A_swords.json` (Claude Opus), `coder_B_swords.json` (GPT-6.2 Astra; Gemini 4 Carbon was not available that day): independent marks; each coder worked in a folder holding only the sheet and the guide.
+- `key_swords.json`: maps each `X` message to its player, model, seat and clock time, with the text as published in `research/four-swords/RADIO-LOG.md`.
+- `swords_entries.json`: the seventeen entries into the stage (start, end, layout, rupees, how each ended), read from the Radio.
+- `swords_host_frames.csv`: the host's own frame count, every two seconds, for every room of the day (from the host's log; `room` is a letter per room).
+- `swords_seats.json`: counts from each seat's own step log for three windows of the day (steps, mean thinking time, steps that moved the Link, steps that only opened a picture). The step logs themselves are not published.
+- `analyze_swords.py`: computes the agreement of the two coders and each player's share per mark, writes `results_swords.json` and draws Figure 8. Run it from the repository root: `python3 research/coding/analyze_swords.py`.
