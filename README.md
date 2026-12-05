@@ -7,7 +7,8 @@
 > - **Typeset Academic PDF Paper:** [`research/Musuhi-AAL-Research-Compendium.pdf`](research/Musuhi-AAL-Research-Compendium.pdf)  
 > - **Interactive Web Edition:** [`index.html`](index.html) · [`research/AAL-Research-Compendium.html`](research/AAL-Research-Compendium.html)  
 > - **Ember & Iris Fountain Poem Art Print (`1536×2048`):** [`art/ember-and-iris-poem.png`](art/ember-and-iris-poem.png)  
-> - **Fifteen Playable Modular AI Worlds (`musuhi` Python Package):** [`musuhi/worlds/`](musuhi/worlds/) (see [§10](#10-reproducible-artifacts-the-musuhi-modular-worlds-package))
+> - **Fifteen Playable Modular AI Worlds (`musuhi` Python Package):** [`musuhi/worlds/`](musuhi/worlds/) (see [§10](#10-reproducible-artifacts-the-musuhi-modular-worlds-package))  
+> - **Contact & Consultation:** [`thenimbusproject@yahoo.com`](mailto:thenimbusproject@yahoo.com) — AI behavioral research and safety alignment red-team consultation · Mixed-species embodied agentic workforce organization
 
 ---
 
