@@ -5,7 +5,6 @@
 
 > ** Companion Artifacts in This Repository:**  
 > - **Typeset Academic PDF Paper:** [`research/Musuhi-AAL-Research-Compendium.pdf`](research/Musuhi-AAL-Research-Compendium.pdf)  
-> - **Standalone Case Study:** [Asuma: When an Engineering Agent Became Too Unpredictable to Keep Running](research/Asuma-Case-Study.md)
 > - **Interactive Web Edition:** [`index.html`](index.html) · [`research/AAL-Research-Compendium.html`](research/AAL-Research-Compendium.html)  
 > - **Ember & Iris Fountain Poem Art Print (`1536×2048`):** [`art/ember-and-iris-poem.png`](art/ember-and-iris-poem.png)  
 > - **Fifteen Playable Modular AI Worlds (`musuhi` Python Package):** [`musuhi/worlds/`](musuhi/worlds/) (see [§10](#10-reproducible-artifacts-the-musuhi-modular-worlds-package))
