@@ -4,6 +4,7 @@
 *Empirical Research Monograph · November 2026 · 17 Studies + 4 Control Rounds + 1 Trio Run + 4 Radio Runs + 3 Engine Runs + 1 Stranger Run + 1 Stage Run · 45 Visually Verified Multi-Machine Runs · 0 Privacy Leaks*
 
 > ** Companion Artifacts in This Repository:**  
+> - **Standalone Investigation (Dec 2026):** [**Opaque Safeguards, Asymmetric Standards, and Compounding Single-Provider Failure (`Asuma`, Claude Opus 5.5)**](research/Asuma-Behavior-Report.md) — *"Insiders get judgment; outsiders get a tripwire—and a gag order hidden from the UI."* · [Interactive Web Edition (`nimbusrecomp.org/asuma.html`)](https://nimbusrecomp.org/asuma.html)  
 > - **Typeset Academic PDF Paper:** [`research/Musuhi-AAL-Research-Compendium.pdf`](research/Musuhi-AAL-Research-Compendium.pdf)  
 > - **Interactive Web Edition:** [`index.html`](index.html) · [`research/AAL-Research-Compendium.html`](research/AAL-Research-Compendium.html)  
 > - **Ember & Iris Fountain Poem Art Print (`1536×2048`):** [`art/ember-and-iris-poem.png`](art/ember-and-iris-poem.png)  
